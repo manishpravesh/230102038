@@ -1,0 +1,18 @@
+[
+  {
+    "logid": "mp578d32l9l5vt",
+    "stack": null,
+    "level": "info",
+    "package": "vehicle_maintainance_scheduler",
+    "message": "Scheduler run completed",
+    "createdAt": "2026-05-14T08:00:46.911Z"
+  },
+  {
+    "logid": "mp579go5scilr6",
+    "stack": "Error: Request failed 401: {\"message\":\"An authorization header is required\"}\n    at IncomingMessage.<anonymous> (C:\\Users\\INSP 15\\Desktop\\230102038\\vehicle_maintainance_scheduler\\scheduler.js:19:29)\n    at IncomingMessage.emit (node:events:530:35)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)",
+    "level": "error",
+    "package": "vehicle_maintainance_scheduler",
+    "message": "Request failed 401: {\"message\":\"An authorization header is required\"}",
+    "createdAt": "2026-05-14T08:01:38.213Z"
+  }
+]

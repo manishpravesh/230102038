@@ -1,0 +1,10 @@
+create a logging module:
+body: stack, level, package, message
+res: logid, message="log created successfully";
+
+api depots(time limit) vehicles = http://4.224.186.213/evaluation-service/depots
+it has : ID, MechanicHours
+api of vehicles = http://4.224.186.213/evaluation-service/vehicles
+has : TaskId, Duration, Impact
+imapct and hours cannot exceed Mechanic hours
+
